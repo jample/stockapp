@@ -1,0 +1,185 @@
+INFO:     Will watch for changes in these directories: ['/Volumes/wddata/jianbodata/mycode/kiro/newdemo']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [42520] using WatchFiles
+2025-08-05 15:55:39,210 - src.stock_analytics_app.utils.logging - INFO - Logging configured - Level: INFO, File: None
+2025-08-05 15:55:39,214 - src.stock_analytics_app.main - INFO - FastAPI application created - Environment: development
+INFO:     Started server process [42524]
+INFO:     Waiting for application startup.
+2025-08-05 15:55:39,214 - src.stock_analytics_app.main - INFO - Starting Stock Analytics Application...
+2025-08-05 15:55:39,219 - src.stock_analytics_app.database - INFO - Connected to MongoDB async client: stock_analytics
+2025-08-05 15:55:39,221 - src.stock_analytics_app.database - INFO - Connected to MongoDB sync client: stock_analytics
+2025-08-05 15:55:39,223 - src.stock_analytics_app.database - INFO - Database indexes created successfully
+2025-08-05 15:55:39,223 - src.stock_analytics_app.main - INFO - Database initialized successfully
+2025-08-05 15:55:39,224 - apscheduler.scheduler - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2025-08-05 15:55:39,224 - apscheduler.scheduler - INFO - Added job "Daily Stock Data Update" to job store "default"
+2025-08-05 15:55:39,224 - apscheduler.scheduler - INFO - Scheduler started
+2025-08-05 15:55:39,224 - src.stock_analytics_app.services.data_scheduler - INFO - Data scheduler started. Daily updates scheduled for 18:00 US/Eastern
+2025-08-05 15:55:39,224 - src.stock_analytics_app.main - INFO - Data scheduler started successfully
+INFO:     Application startup complete.
+2025-08-05 15:55:55,656 - src.stock_analytics_app.api.stocks - INFO - Searching stocks with query: MSF
+2025-08-05 15:55:55,658 - src.stock_analytics_app.api.stocks - INFO - Found 1 results for query: MSF
+2025-08-05 15:55:57,217 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1y
+2025-08-05 15:55:57,220 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 15:55:57,232 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1y
+2025-08-05 15:55:57,236 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 15:56:10,714 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'GOOGL', 'MSFT', 'TSLA']
+2025-08-05 15:56:10,714 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'GOOGL', 'MSFT', 'TSLA']
+2025-08-05 15:56:13,559 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 2.84 seconds
+2025-08-05 15:56:13,559 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 15:58:07,876 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1d
+2025-08-05 15:58:07,879 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 15:58:07,881 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for GOOGL with period 1d
+2025-08-05 15:58:07,883 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for GOOGL
+2025-08-05 15:58:07,885 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1d
+2025-08-05 15:58:07,887 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 15:58:10,162 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:10,162 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:11,696 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.53 seconds
+2025-08-05 15:58:11,697 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 15:58:12,921 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:12,921 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:14,363 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.44 seconds
+2025-08-05 15:58:14,363 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 15:58:17,994 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:17,994 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:19,104 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.11 seconds
+2025-08-05 15:58:19,104 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 15:58:25,247 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:25,247 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:26,974 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.73 seconds
+2025-08-05 15:58:26,974 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 15:58:40,178 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:40,179 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'GOOGL', 'TSLA', 'MSFT']
+2025-08-05 15:58:41,727 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.55 seconds
+2025-08-05 15:58:41,728 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:05:30,684 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1d
+2025-08-05 16:05:30,689 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 16:05:30,692 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for GOOGL with period 1d
+2025-08-05 16:05:30,695 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for GOOGL
+2025-08-05 16:05:30,698 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1d
+2025-08-05 16:05:30,700 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 16:05:33,395 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:05:33,395 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:05:35,071 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.67 seconds
+2025-08-05 16:05:35,071 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:05:36,683 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:05:36,683 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:05:38,874 - src.stock_analytics_app.services.realtime_stock_service - ERROR - Error fetching quote for GOOGL: Failed to perform, curl: (35) TLS connect error: error:00000000:invalid library (0):OPENSSL_internal:invalid library (0). See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2025-08-05 16:05:38,877 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 2.19 seconds
+2025-08-05 16:05:38,877 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 3/4 symbols
+2025-08-05 16:05:44,581 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:05:44,581 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:05:45,745 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.16 seconds
+2025-08-05 16:05:45,745 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:06:13,303 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:06:13,304 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'TSLA', 'GOOGL', 'MSFT']
+2025-08-05 16:06:14,492 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.19 seconds
+2025-08-05 16:06:14,492 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:08:03,183 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1d
+2025-08-05 16:08:03,185 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 16:08:03,188 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for GOOGL with period 1d
+2025-08-05 16:08:03,191 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for GOOGL
+2025-08-05 16:08:03,193 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1d
+2025-08-05 16:08:03,195 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 16:08:04,711 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['GOOGL', 'MSFT', 'TSLA', 'AAPL']
+2025-08-05 16:08:04,712 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['GOOGL', 'MSFT', 'TSLA', 'AAPL']
+2025-08-05 16:08:07,272 - src.stock_analytics_app.services.realtime_stock_service - ERROR - Error fetching quote for GOOGL: Failed to perform, curl: (35) TLS connect error: error:00000000:invalid library (0):OPENSSL_internal:invalid library (0). See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2025-08-05 16:08:07,276 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 2.56 seconds
+2025-08-05 16:08:07,276 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 3/4 symbols
+2025-08-05 16:08:09,431 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['GOOGL', 'MSFT', 'TSLA', 'AAPL']
+2025-08-05 16:08:09,431 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['GOOGL', 'MSFT', 'TSLA', 'AAPL']
+2025-08-05 16:08:10,639 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.21 seconds
+2025-08-05 16:08:10,640 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:08:25,761 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1d
+2025-08-05 16:08:25,765 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 16:08:25,768 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for GOOGL with period 1d
+2025-08-05 16:08:25,770 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for GOOGL
+2025-08-05 16:08:25,772 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1d
+2025-08-05 16:08:25,775 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 16:08:27,686 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'MSFT', 'GOOGL', 'TSLA']
+2025-08-05 16:08:27,686 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'MSFT', 'GOOGL', 'TSLA']
+2025-08-05 16:08:28,902 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.22 seconds
+2025-08-05 16:08:28,903 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:08:34,735 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['GOOGL', 'AAPL', 'MSFT', 'TSLA']
+2025-08-05 16:08:34,735 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['GOOGL', 'AAPL', 'MSFT', 'TSLA']
+2025-08-05 16:08:35,856 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.12 seconds
+2025-08-05 16:08:35,856 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:08:37,395 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1y
+2025-08-05 16:08:37,401 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 16:08:37,463 - src.stock_analytics_app.api.analytics - INFO - Getting KPI analysis for AAPL
+2025-08-05 16:08:37,465 - src.stock_analytics_app.services.kpi_analyzer - INFO - Starting KPI analysis for AAPL
+2025-08-05 16:08:37,471 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for AAPL
+2025-08-05 16:08:37,473 - src.stock_analytics_app.services.kpi_analyzer - INFO - KPI analysis completed for AAPL: hold with 53.1% confidence
+2025-08-05 16:08:37,473 - src.stock_analytics_app.api.analytics - INFO - Successfully generated KPI analysis for AAPL with signal: hold
+2025-08-05 16:08:37,475 - src.stock_analytics_app.api.macd - INFO - Retrieving MACD analysis for AAPL
+2025-08-05 16:08:37,481 - src.stock_analytics_app.api.macd - INFO - Successfully retrieved MACD analysis for AAPL
+2025-08-05 16:08:50,930 - src.stock_analytics_app.api.stocks - INFO - Searching stocks with query: MSFT
+2025-08-05 16:08:50,940 - src.stock_analytics_app.api.stocks - INFO - Found 1 results for query: MSFT
+2025-08-05 16:08:51,905 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1y
+2025-08-05 16:08:51,907 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 16:08:51,944 - src.stock_analytics_app.api.analytics - INFO - Getting KPI analysis for MSFT
+2025-08-05 16:08:51,947 - src.stock_analytics_app.services.kpi_analyzer - INFO - Starting KPI analysis for MSFT
+2025-08-05 16:08:51,949 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for MSFT
+2025-08-05 16:08:51,950 - src.stock_analytics_app.services.kpi_analyzer - INFO - KPI analysis completed for MSFT: hold with 56.8% confidence
+2025-08-05 16:08:51,950 - src.stock_analytics_app.api.analytics - INFO - Successfully generated KPI analysis for MSFT with signal: hold
+2025-08-05 16:08:51,953 - src.stock_analytics_app.api.macd - INFO - Retrieving MACD analysis for MSFT
+2025-08-05 16:08:51,956 - src.stock_analytics_app.api.macd - INFO - Successfully retrieved MACD analysis for MSFT
+2025-08-05 16:10:07,691 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1d
+2025-08-05 16:10:07,694 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 16:10:07,697 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for GOOGL with period 1d
+2025-08-05 16:10:07,700 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for GOOGL
+2025-08-05 16:10:07,702 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1d
+2025-08-05 16:10:07,704 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 16:10:10,239 - src.stock_analytics_app.api.stocks - INFO - Searching stocks with query: MSFT
+2025-08-05 16:10:10,240 - src.stock_analytics_app.api.stocks - INFO - Found 1 results for query: MSFT
+2025-08-05 16:10:11,333 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for MSFT with period 1y
+2025-08-05 16:10:11,337 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for MSFT
+2025-08-05 16:10:11,349 - src.stock_analytics_app.api.analytics - INFO - Getting KPI analysis for MSFT
+2025-08-05 16:10:11,360 - src.stock_analytics_app.services.kpi_analyzer - INFO - Starting KPI analysis for MSFT
+2025-08-05 16:10:11,364 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for MSFT
+2025-08-05 16:10:11,365 - src.stock_analytics_app.services.kpi_analyzer - INFO - KPI analysis completed for MSFT: hold with 56.8% confidence
+2025-08-05 16:10:11,366 - src.stock_analytics_app.api.analytics - INFO - Successfully generated KPI analysis for MSFT with signal: hold
+2025-08-05 16:10:11,366 - src.stock_analytics_app.api.macd - INFO - Retrieving MACD analysis for MSFT
+2025-08-05 16:10:11,368 - src.stock_analytics_app.api.macd - INFO - Successfully retrieved MACD analysis for MSFT
+2025-08-05 16:10:23,903 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for AAPL with period 1y
+2025-08-05 16:10:23,907 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for AAPL
+2025-08-05 16:10:23,931 - src.stock_analytics_app.api.analytics - INFO - Getting KPI analysis for AAPL
+2025-08-05 16:10:23,933 - src.stock_analytics_app.services.kpi_analyzer - INFO - Starting KPI analysis for AAPL
+2025-08-05 16:10:23,935 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for AAPL
+2025-08-05 16:10:23,936 - src.stock_analytics_app.services.kpi_analyzer - INFO - KPI analysis completed for AAPL: hold with 53.1% confidence
+2025-08-05 16:10:23,936 - src.stock_analytics_app.api.analytics - INFO - Successfully generated KPI analysis for AAPL with signal: hold
+2025-08-05 16:10:23,938 - src.stock_analytics_app.api.macd - INFO - Retrieving MACD analysis for AAPL
+2025-08-05 16:10:23,941 - src.stock_analytics_app.api.macd - INFO - Successfully retrieved MACD analysis for AAPL
+2025-08-05 16:10:37,325 - src.stock_analytics_app.api.stocks - INFO - Getting stock data for GOOGL with period 1y
+2025-08-05 16:10:37,328 - src.stock_analytics_app.api.stocks - INFO - Successfully retrieved 250 data points for GOOGL
+2025-08-05 16:10:37,906 - src.stock_analytics_app.api.analytics - INFO - Getting KPI analysis for GOOGL
+2025-08-05 16:10:37,907 - src.stock_analytics_app.services.kpi_analyzer - INFO - Starting KPI analysis for GOOGL
+2025-08-05 16:10:37,910 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for GOOGL
+2025-08-05 16:10:37,910 - src.stock_analytics_app.services.kpi_analyzer - INFO - KPI analysis completed for GOOGL: buy with 70.3% confidence
+2025-08-05 16:10:37,910 - src.stock_analytics_app.api.analytics - INFO - Successfully generated KPI analysis for GOOGL with signal: buy
+2025-08-05 16:10:37,912 - src.stock_analytics_app.api.macd - INFO - Retrieving MACD analysis for GOOGL
+2025-08-05 16:10:42,142 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['TSLA', 'AAPL', 'GOOGL', 'MSFT']
+2025-08-05 16:10:42,142 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['TSLA', 'AAPL', 'GOOGL', 'MSFT']
+2025-08-05 16:10:43,630 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.49 seconds
+2025-08-05 16:10:43,630 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:10:45,167 - src.stock_analytics_app.api.stocks - INFO - Realtime quotes requested for 4 symbols: ['AAPL', 'MSFT', 'GOOGL', 'TSLA']
+2025-08-05 16:10:45,167 - src.stock_analytics_app.services.realtime_stock_service - INFO - Fetching realtime data for 4 symbols: ['AAPL', 'MSFT', 'GOOGL', 'TSLA']
+2025-08-05 16:10:46,567 - src.stock_analytics_app.services.realtime_stock_service - INFO - Completed fetching 4 symbols in 1.40 seconds
+2025-08-05 16:10:46,568 - src.stock_analytics_app.api.stocks - INFO - Successfully fetched realtime data for 4/4 symbols
+2025-08-05 16:10:50,229 - src.stock_analytics_app.api.analytics - INFO - Getting KPI analysis for MSFT
+2025-08-05 16:10:50,232 - src.stock_analytics_app.services.kpi_analyzer - INFO - Starting KPI analysis for MSFT
+2025-08-05 16:10:50,235 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for MSFT
+2025-08-05 16:10:50,236 - src.stock_analytics_app.services.kpi_analyzer - INFO - KPI analysis completed for MSFT: hold with 56.8% confidence
+2025-08-05 16:10:50,236 - src.stock_analytics_app.api.analytics - INFO - Successfully generated KPI analysis for MSFT with signal: hold
+2025-08-05 16:10:50,237 - src.stock_analytics_app.api.analytics - INFO - Getting price trends for MSFT
+2025-08-05 16:10:50,240 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for MSFT
+2025-08-05 16:10:50,245 - src.stock_analytics_app.api.analytics - INFO - Getting volume analysis for MSFT
+2025-08-05 16:10:50,251 - src.stock_analytics_app.services.technical_indicators - INFO - Calculated all indicators for MSFT
+2025-08-05 16:10:50,251 - src.stock_analytics_app.api.analytics - ERROR - Error getting volume analysis for MSFT: 'volume'
+2025-08-05 16:10:50,252 - src.stock_analytics_app.api.macd - INFO - Retrieving MACD analysis for MSFT
+2025-08-05 16:10:50,254 - src.stock_analytics_app.api.macd - INFO - Successfully retrieved MACD analysis for MSFT
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+2025-08-05 16:31:41,612 - src.stock_analytics_app.main - INFO - Shutting down Stock Analytics Application...
+2025-08-05 16:31:41,613 - src.stock_analytics_app.services.data_scheduler - INFO - Data scheduler stopped
+2025-08-05 16:31:41,613 - src.stock_analytics_app.main - INFO - Data scheduler stopped

@@ -1,0 +1,31 @@
+
+> stock-analytics-frontend@1.0.0 client:dev
+> webpack serve --mode development
+
+<i> [webpack-dev-server] [HPM] Proxy created: /api  -> http://localhost:8000
+<i> [webpack-dev-server] Project is running at:
+<i> [webpack-dev-server] Loopback: http://localhost:8080/
+<i> [webpack-dev-server] On Your Network (IPv4): http://192.168.10.22:8080/
+<i> [webpack-dev-server] On Your Network (IPv6): http://[fe80::1]:8080/
+<i> [webpack-dev-server] Content not from webpack is served from '/Volumes/wddata/jianbodata/mycode/kiro/newdemo/frontend/public' directory
+<i> [webpack-dev-server] 404s will fallback to '/index.html'
+<i> [webpack-dev-middleware] wait until bundle finished: /
+asset main.js 10.6 MiB [emitted] (name: main)
+asset index.html 589 bytes [emitted]
+orphan modules 318 KiB [orphan] 196 modules
+runtime modules 28.1 KiB 14 modules
+javascript modules 3.75 MiB
+  modules by path ./node_modules/ 3.47 MiB 235 modules
+  modules by path ./src/ 279 KiB 17 modules
+asset modules 5.2 KiB
+  data:image/svg+xml,%3csvg xmlns=%27.. 281 bytes [built] [code generated]
+  data:image/svg+xml,%3csvg xmlns=%27.. 281 bytes [built] [code generated]
+  data:image/svg+xml,%3csvg xmlns=%27.. 279 bytes [built] [code generated]
+  data:image/svg+xml,%3csvg xmlns=%27.. 161 bytes [built] [code generated]
+  data:image/svg+xml,%3csvg xmlns=%27.. 271 bytes [built] [code generated]
+  + 14 modules
+webpack 5.101.0 compiled successfully in 1057 ms
+(node:42570) [DEP0060] DeprecationWarning: The `util._extend` API is deprecated. Please use Object.assign() instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+<i> [webpack-dev-server] Gracefully shutting down. To force exit, press ^C again. Please wait...
+<i> [webpack-dev-server] [HPM] server close signal received: closing proxy server

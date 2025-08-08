@@ -1,0 +1,65 @@
+version: '3.8'
+
+services:
+  frontend-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: development
+    ports:
+      - "3000:3000"
+      - "8080:8080"
+    volumes:
+      - .:/app
+      - /app/node_modules
+    environment:
+      - NODE_ENV=development
+      - API_BASE_URL=http://backend:8000
+      - CHOKIDAR_USEPOLLING=true
+    depends_on:
+      - backend
+    networks:
+      - stock-analytics-network
+
+  frontend-prod:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: production
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - API_BASE_URL=http://backend:8000
+    depends_on:
+      - backend
+    networks:
+      - stock-analytics-network
+    restart: unless-stopped
+
+  backend:
+    image: stock-analytics-backend:latest
+    ports:
+      - "8000:8000"
+    environment:
+      - MONGODB_URL=mongodb://mongodb:27017/stock_analytics
+    depends_on:
+      - mongodb
+    networks:
+      - stock-analytics-network
+
+  mongodb:
+    image: mongo:6.0
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      - stock-analytics-network
+
+networks:
+  stock-analytics-network:
+    driver: bridge
+
+volumes:
+  mongodb_data:
